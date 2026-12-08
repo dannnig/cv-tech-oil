@@ -7,7 +7,7 @@ Vârsta: 35 de ani
 Naționalitate: Republica Moldova   
 Adresa: Chișinău, Republica Moldova   
 Telefon: (+373)78270723   
-Email: dan.ignat.work@gmail.com
+E-mail: dan.ignat.work@gmail.com
 
 ## Studii și formare
 - Bacalaureat;
