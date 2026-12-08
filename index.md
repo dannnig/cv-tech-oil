@@ -29,11 +29,11 @@ Abilități diplomatice, flexibilitate, introspecție, gândire logică și anal
 
 
 ## Experiență de lucru corelată
-•  Ianuarie 2018 – decembrie 2021: Content Manager, Social Media Manager & supervizor de prețuri, Electroplus SRL, cu  atribuții suplimentare de webmaster, designer/editor grafic & video, formare și optimizare prețuri, email marketing. Am implementat campanii promoționale, cu pregătirea materialelor promoționale (leaflet, booklet, banner, etc.). Lucru cu bazele de date. Am efectuat studiul pieții locale pe segmentul produselor din operare, am compilat statistici comparatorii pe segmente de produse. Localizat și propus potențiale noi oferte & acorduri business (B2B), propus noi idei de business.
+- Ianuarie 2018 – decembrie 2021: Content Manager, Social Media Manager & supervizor de prețuri, Electroplus SRL, cu  atribuții suplimentare de webmaster, designer/editor grafic & video, formare și optimizare prețuri, email marketing. Am implementat campanii promoționale, cu pregătirea materialelor promoționale (leaflet, booklet, banner, etc.). Lucru cu bazele de date. Am efectuat studiul pieții locale pe segmentul produselor din operare, am compilat statistici comparatorii pe segmente de produse. Localizat și propus potențiale noi oferte & acorduri business (B2B), propus noi idei de business.
 Dezvoltat magazinul online de la zero la 15000+ produse (câte 7500+ în 2 limbi), cu peste 25000 de imagini, taxonomie specifică Wordpress-WooCommerce și specificații HTML. 
-•  Ianuarie 2024 – septembrie 2025: Operator supraveghere video, „Laser Processing – East SRL”. Atribuții de dispecer monitorizare și reacționare, elaborare de rapoarte zilnice în baza activității și rapoarte speciale pentru obiectele supravegheate. Lucru în ture mixte, de zi și nocturne.
-•  Freelancing
+- Ianuarie 2024 – septembrie 2025: Operator supraveghere video, „Laser Processing – East SRL”. Atribuții de dispecer monitorizare și reacționare, elaborare de rapoarte zilnice în baza activității și rapoarte speciale pentru obiectele supravegheate. Lucru în ture mixte, de zi și nocturne.
+-  Freelancing
 
 ### Alte aptitudini & experiențe conexe, utile
-•  Aptitudini & experiență de reparații auto
-•  Aptitudini & experiență extinsă de lucru cu instrumente și scule electrice, sau cu motoare cu ardere internă
+-  Aptitudini & experiență de reparații auto
+-  Aptitudini & experiență extinsă de lucru cu instrumente și scule electrice, sau cu motoare cu ardere internă
