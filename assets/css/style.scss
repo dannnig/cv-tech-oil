@@ -1,2 +1,9 @@
 ---
 ---
+
+@import "jekyll-theme-minimal";
+
+/* Hides the footer across common GitHub Pages themes */
+footer, .site-footer, .site-footer-credits, .footer {
+  display: none !important;
+}
