@@ -18,7 +18,7 @@ E-mail: dan.ignat.work@gmail.com
 
 ## Cunoștințe lingvistice
 - Română — Excelent, limbă maternă
-- Rusă — Fluent
+- Rusă — Excelent
 - Engleză — Mediu
 - Franceză — Începător spre mediu (în trecut fluent)
 
