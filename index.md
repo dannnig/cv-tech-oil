@@ -35,5 +35,6 @@ Dezvoltat magazinul online de la zero la 15000+ produse (câte 7500+ în 2 limbi
 -  Freelancing
 
 ### Alte aptitudini & experiențe conexe, utile
+-  Aptitudini & experiență de identificare și depanare a unor probleme tehnice
 -  Aptitudini & experiență de reparații auto
 -  Aptitudini & experiență extinsă de lucru cu instrumente și scule electrice, sau cu motoare cu ardere internă
